@@ -73,6 +73,54 @@ export function Projects() {
           </a>
         </div>
 
+        {/* Featured project */}
+        <div className="mt-8 rounded-2xl border border-blue-500/30 bg-[#0C1429] p-6 sm:p-8">
+          <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
+            <div className="min-w-0">
+              <div className="mb-3 inline-flex rounded-full border border-blue-500/30 bg-blue-500/10 px-3 py-1 text-xs font-medium text-blue-300">
+                Featured Project
+              </div>
+              <h3 className="font-display text-xl font-semibold text-slate-50">
+                SkillSync AI – Intelligent Skill Gap Analyzer
+              </h3>
+              <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-300">
+                An AI-powered career-preparation platform that analyzes resumes
+                against target job descriptions, identifies matched, partially
+                matched, and missing skills, and helps users understand where
+                to focus their learning.
+              </p>
+              <div className="mt-4 flex flex-wrap gap-2">
+                {["React", "TypeScript", "Vite", "Node.js", "Express.js", "Google Gemini", "Supabase", "PostgreSQL"].map((technology) => (
+                  <span
+                    key={technology}
+                    className="rounded-full border border-slate-700 bg-[#111C38] px-3 py-1 text-xs text-slate-300"
+                  >
+                    {technology}
+                  </span>
+                ))}
+              </div>
+            </div>
+            <div className="flex shrink-0 flex-wrap gap-3">
+              <a
+                href="https://github.com/deepaksharma180308-cloud/SkillSync-AI"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-lg bg-gradient-to-r from-blue-600 to-violet-600 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:from-blue-500 hover:to-violet-500"
+              >
+                Source Code <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+              <a
+                href="https://skillsync-virid.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-lg border border-slate-700 bg-[#0D152B] px-4 py-2.5 text-sm font-medium text-slate-100 transition-colors hover:border-blue-500/60 hover:bg-[#111C38]"
+              >
+                Live Demo <ArrowUpRight className="h-4 w-4 text-blue-400" aria-hidden="true" />
+              </a>
+            </div>
+          </div>
+        </div>
+
         {loading ? (
           <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {[1, 2, 3].map((item) => (
