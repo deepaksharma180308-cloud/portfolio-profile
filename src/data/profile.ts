@@ -1,3 +1,4 @@
+import avatarImage from "../assets/images/deepak-profile.webp";
 export interface FocusArea {
   title: string;
   description: string;
@@ -25,7 +26,7 @@ export const PROFILE: PortfolioProfile = {
   linkedinHandle: "linkedin.com/in/deepak-sharma-07186b415",
   githubUrl: "https://github.com/deepaksharma180308-cloud",
   githubUsername: "deepaksharma180308-cloud",
-  avatarSrc: "/src/assets/images/developer_avatar_1796406448849.jpg",
+  avatarSrc: avatarImage,
   focusAreas: [
     {
       title: "Software Development",
